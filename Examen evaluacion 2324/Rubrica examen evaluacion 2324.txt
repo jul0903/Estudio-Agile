@@ -1,0 +1,30 @@
+RÚBRICA
+Character controller, incluyendo animaciones - 2p
+- Correr en las 4 direcciones + idle estático - 1p
+- Animaciones (talar arboles, construir tienda, construir estatua, cavar pozo, regar plantas) - 1p
+
+Gestión del mapa, incluyendo gestión de capas - 2p
+- Pintar el mapa perfecto, incluyendo elementos interactuables - 1p
+- Lógica de la cueva - 1p
+
+Gestor de mensajes -  1p
+- Todos los mensajes de los elementos interactuables noNPC, con un gestor, que permita mensajes de éxito y fracaso - 0.5p
+- Todos los mensajes de los NPC, con un gestor, que permita mensajes - 0.5p
+
+Gestor de NPCs - 1p
+- Pintar personajes desde el json con sus animaciones - 1p 
+
+Gestor de UI (tanto contadores, como acciones) - 1.5p
+- Hacer que sobre cada elemento interactuable (sea NPC o no), aparezca su accion corrspondiente - 0.75p
+- Pintar la UI, inicializarla y hacer que se incremente cuando toca - 0.75p
+
+Lógica de juego - 2.5p
+- Honrar a radev y caer a la cueva
+- Abrir el cofre y obtener las herramientas
+- Talar los 6 árboles
+- Cavar pozo
+- Regar plantas
+- Construir tienda
+- Alimentar animales
+- Hacer que con los recusos obtenga oro
+- Construir estatua para aprobar
